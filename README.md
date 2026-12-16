@@ -1,6 +1,6 @@
 # Selim e espigão de bicicleta — Modelação 3D em Solid Edge
 
-Projeto da unidade curricular **Desenho e Modelação Geométrica** (Instituto Superior Técnico, 2023/2024, 1.º semestre).
+Projeto da unidade curricular **Desenho e Modelação Geométrica** da Licenciatura em Engenharia Eletrónica (LEE) do Instituto Superior Técnico, em 2023/2024 (1.º semestre).
 
 Modelação completa de um conjunto **selim + espigão de bicicleta**: desenho de cada peça, montagem do conjunto e desenhos técnicos normalizados (cortes, cotagem e desenho de conjunto com lista de peças).
 
@@ -52,4 +52,4 @@ Para abrir os modelos, usa o **Solid Edge** (há uma Student Edition gratuita) e
 
 ## Autor
 
-Miguel Duarte, Licenciatura no Instituto Superior Técnico
+Miguel Duarte, Licenciatura em Engenharia Eletrónica (LEE) do Instituto Superior Técnico
