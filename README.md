@@ -1,55 +1,55 @@
-# Selim e espigão de bicicleta — Modelação 3D em Solid Edge
+# Bicycle saddle and seatpost: 3D modelling in Solid Edge
 
-Projeto da unidade curricular **Desenho e Modelação Geométrica** da Licenciatura em Engenharia Eletrónica (LEE) do Instituto Superior Técnico, em 2023/2024 (1.º semestre).
+Project for the **Technical Drawing and Geometric Modelling** course of the BSc in Electronics Engineering at Instituto Superior Técnico (IST), 2023/2024, 1st semester.
 
-Modelação completa de um conjunto **selim + espigão de bicicleta**: desenho de cada peça, montagem do conjunto e desenhos técnicos normalizados (cortes, cotagem e desenho de conjunto com lista de peças).
+Complete model of a **bicycle saddle and seatpost assembly**: every part, the assembly and the standard technical drawings (sections, dimensioning and an assembly drawing with a parts list).
 
 <p align="center">
-  <img src="imagens/vista-3d.png" alt="Vista isométrica do conjunto" width="320">
+  <img src="imagens/vista-3d.png" alt="Isometric view of the assembly" width="320">
 </p>
 
-## Conjunto
+## Assembly
 
-| # | Peça | Material | Qtd. | Massa |
-|---|------|----------|------|-------|
-| 1 | Espigão (P6) | Alumínio 1060 | 1 | 0,707 kg |
-| 2 | Suporte (P5) | Alumínio 1060 | 2 | 0,020 kg |
-| 3 | Peça de borracha (P4) | Silicone | 2 | 0,009 kg |
-| 4 | Peça em alumínio (P3) | Alumínio 1060 | 2 | 0,015 kg |
-| 5 | Selim (P2) | Nylon | 1 | 0,110 kg |
-| 6 | Parafuso sextavado M8×1×35 (normalizado) | Aço 8.8 | 2 | — |
+| # | Part | Material | Qty | Mass |
+|---|------|----------|-----|------|
+| 1 | Seatpost (P6) | Aluminium 1060 | 1 | 0.707 kg |
+| 2 | Clamp (P5) | Aluminium 1060 | 2 | 0.020 kg |
+| 3 | Rubber part (P4) | Silicone | 2 | 0.009 kg |
+| 4 | Aluminium part (P3) | Aluminium 1060 | 2 | 0.015 kg |
+| 5 | Saddle (P2) | Nylon | 1 | 0.110 kg |
+| 6 | Hex bolt M8×1×35 (standard part) | Steel 8.8 | 2 | — |
 
-Comprimento do espigão: 400 mm · Diâmetro: 30 mm
+Seatpost length: 400 mm · Diameter: 30 mm
 
-## Desenhos técnicos
+## Technical drawings
 
-**Desenho de conjunto (P8)**, com corte A-A e lista de peças:
+**Assembly drawing (P8)**, with section A-A and the parts list:
 
-![Desenho de conjunto](imagens/P8-desenho-de-conjunto.png)
+![Assembly drawing](imagens/P8-desenho-de-conjunto.png)
 
-| Suporte, com cortes (P5) | Espigão, com cotagem (P6) | Peça de borracha (P4) |
+| Clamp, with sections (P5) | Seatpost, dimensioned (P6) | Rubber part (P4) |
 |---|---|---|
 | ![P5](imagens/P5-suporte-cortes.png) | ![P6](imagens/P6-espigao-cotagem.png) | ![P4](imagens/P4-peca-de-borracha.png) |
 
-Os PDFs originais estão em [`desenhos/`](desenhos).
+The original PDFs are in [`desenhos/`](desenhos).
 
-## Estrutura
+## Structure
 
 ```
-modelos-3d/     Peças (.par) e montagem (.asm) em Solid Edge
-desenhos/       Desenhos técnicos em PDF
-exercicios/     Exercícios da cadeira: OT1 (garrafa) e OT2 (flange com ligação aparafusada)
-imagens/        Imagens usadas neste README
+modelos-3d/     Parts (.par) and assembly (.asm) in Solid Edge
+desenhos/       Technical drawings (PDF)
+exercicios/     Course exercises: OT1 (bottle) and OT2 (bolted flange)
+imagens/        Images used in this README
 ```
 
-Para abrir os modelos, usa o **Solid Edge** (há uma Student Edition gratuita) e abre `modelos-3d/P7 110218.asm`. Os nomes dos ficheiros em `modelos-3d/` são os originais, porque a montagem os referencia pelo nome.
+To open the models, use **Solid Edge** (there is a free Student Edition) and open `modelos-3d/P7 110218.asm`. The file names in `modelos-3d/` are the original ones, because the assembly refers to the parts by name.
 
-## Ferramentas e competências
+## Tools and skills
 
-- Solid Edge: modelação de peças, superfícies e montagens com restrições
-- Desenho técnico: vistas, cortes, cotagem, desenho de conjunto e lista de peças
-- Utilização de peças normalizadas (parafusos, porcas e anilhas)
+- Solid Edge: part, surface and constrained assembly modelling
+- Technical drawing: views, sections, dimensioning, assembly drawing and parts list
+- Standard parts (bolts, nuts and washers)
 
-## Autor
+## Author
 
-Miguel Duarte, Licenciatura em Engenharia Eletrónica (LEE) do Instituto Superior Técnico
+Miguel Duarte, BSc in Electronics Engineering, Instituto Superior Técnico
