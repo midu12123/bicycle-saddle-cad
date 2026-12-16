@@ -5,7 +5,7 @@ Project for the **Technical Drawing and Geometric Modelling** course of the BSc 
 Complete model of a **bicycle saddle and seatpost assembly**: every part, the assembly and the standard technical drawings (sections, dimensioning and an assembly drawing with a parts list).
 
 <p align="center">
-  <img src="imagens/vista-3d.png" alt="Isometric view of the assembly" width="320">
+  <img src="images/3d-view.png" alt="Isometric view of the assembly" width="320">
 </p>
 
 ## Assembly
@@ -25,24 +25,24 @@ Seatpost length: 400 mm · Diameter: 30 mm
 
 **Assembly drawing (P8)**, with section A-A and the parts list:
 
-![Assembly drawing](imagens/P8-desenho-de-conjunto.png)
+![Assembly drawing](images/P8-assembly-drawing.png)
 
 | Clamp, with sections (P5) | Seatpost, dimensioned (P6) | Rubber part (P4) |
 |---|---|---|
-| ![P5](imagens/P5-suporte-cortes.png) | ![P6](imagens/P6-espigao-cotagem.png) | ![P4](imagens/P4-peca-de-borracha.png) |
+| ![P5](images/P5-clamp-sections.png) | ![P6](images/P6-seatpost-dimensions.png) | ![P4](images/P4-rubber-part.png) |
 
-The original PDFs are in [`desenhos/`](desenhos).
+The original PDFs are in [`drawings/`](drawings).
 
 ## Structure
 
 ```
-modelos-3d/     Parts (.par) and assembly (.asm) in Solid Edge
-desenhos/       Technical drawings (PDF)
-exercicios/     Course exercises: OT1 (bottle) and OT2 (bolted flange)
-imagens/        Images used in this README
+3d-models/      Parts (.par) and assembly (.asm) in Solid Edge
+drawings/       Technical drawings (PDF)
+exercises/      Course exercises: OT1 (bottle) and OT2 (bolted flange)
+images/         Images used in this README
 ```
 
-To open the models, use **Solid Edge** (there is a free Student Edition) and open `modelos-3d/P7 110218.asm`. The file names in `modelos-3d/` are the original ones, because the assembly refers to the parts by name.
+To open the models, use **Solid Edge** (there is a free Student Edition) and open `3d-models/P7 110218.asm`. The file names in `3d-models/` are the original ones, because the assembly refers to the parts by name.
 
 ## Tools and skills
 

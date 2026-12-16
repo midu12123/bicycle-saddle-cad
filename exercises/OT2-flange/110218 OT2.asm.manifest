@@ -1,0 +1,14 @@
+﻿//// This file contains orignal file paths Vs new file paths which would be used to reconcile the files when they are back to source
+//// The Pack and Go process is completed successfully. 5 documents were copied in this process.
+//// Pack and Go Time: 2023/11/24 14:11:44
+//// TopLevelAssembly: C:\Users\efeit\Documents\110218 OT2.asm:?C:\Users\efeit\Documents\dmg\110218 OT2.asm
+//// Include Drafts:False
+
+C:\Users\efeit\Documents\110218 OT2.asm:?C:\Users\efeit\Documents\dmg\110218 OT2.asm
+C:\Users\efeit\Documents\BN 20229 3370259 flat washer M14_Steel hardness class 100 HV.par:?C:\Users\efeit\Documents\dmg\BN 20229 3370259 flat washer M14_Steel hardness class 100 HV.par
+C:\Users\efeit\Documents\BN 57 1051148 hex head bolt M14x50_Stahl 8_8.par:?C:\Users\efeit\Documents\dmg\BN 57 1051148 hex head bolt M14x50_Stahl 8_8.par
+C:\Users\efeit\Documents\BN 628 1241532 hexagon nut M14_Stainlesssteel nut A2.par:?C:\Users\efeit\Documents\dmg\BN 628 1241532 hexagon nut M14_Stainlesssteel nut A2.par
+C:\Users\efeit\Documents\Flange.par:?C:\Users\efeit\Documents\dmg\Flange.par
+
+//// UniqueFolders
+C:\Users\efeit\Documents:?C:\Users\efeit\Documents\dmg

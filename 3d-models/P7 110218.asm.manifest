@@ -1,0 +1,15 @@
+﻿//// This file contains orignal file paths Vs new file paths which would be used to reconcile the files when they are back to source
+//// The Pack and Go process is completed successfully. 6 documents were copied in this process.
+//// Pack and Go Time: 2023/12/18 23:08:31
+//// TopLevelAssembly: C:\Users\efeit\Documents\P7 110218.asm:?C:\Users\efeit\Documents\P7 110218\P7 110218.asm
+//// Include Drafts:False
+
+C:\Users\efeit\Documents\P2 110218 .par:?C:\Users\efeit\Documents\P7 110218\P2 110218 .par
+C:\Users\efeit\Documents\P3 110218.par:?C:\Users\efeit\Documents\P7 110218\P3 110218.par
+C:\Users\efeit\Documents\P4 110218.par:?C:\Users\efeit\Documents\P7 110218\P4 110218.par
+C:\Users\efeit\Documents\P7 110218.asm:?C:\Users\efeit\Documents\P7 110218\P7 110218.asm
+C:\Users\efeit\Documents\peca 5.par:?C:\Users\efeit\Documents\P7 110218\peca 5.par
+C:\Users\efeit\Documents\peça 618.par:?C:\Users\efeit\Documents\P7 110218\peça 618.par
+
+//// UniqueFolders
+C:\Users\efeit\Documents:?C:\Users\efeit\Documents\P7 110218
